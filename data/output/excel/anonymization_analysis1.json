@@ -1,0 +1,567 @@
+[
+    {
+        "model": "mistral-small-4-119b-2603",
+        "response": {
+            "columns": [
+                {
+                    "table": "13_AS_Sadales_tikls_Electric_meaters",
+                    "column": "Energy (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying and does not contain personal information."
+                },
+                {
+                    "table": "13_AS_Sadales_tikls_Electric_meaters",
+                    "column": "Date / Time",
+                    "anonymization_need": "No",
+                    "reasoning": "Timestamp data alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "13_Heat_meaters_kWh_with_Metbox",
+                    "column": "Energy (MWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying and does not contain personal information."
+                },
+                {
+                    "table": "13_Heat_meaters_kWh_with_Metbox",
+                    "column": "Date / Time",
+                    "anonymization_need": "No",
+                    "reasoning": "Timestamp data alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "Timestamp",
+                    "anonymization_need": "No",
+                    "reasoning": "Timestamp data alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "CALD1_OreFunz",
+                    "anonymization_need": "No",
+                    "reasoning": "Functional time data is not directly identifying."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "CALD2_OreFunz",
+                    "anonymization_need": "No",
+                    "reasoning": "Functional time data is not directly identifying."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "PdC_OreFunz",
+                    "anonymization_need": "No",
+                    "reasoning": "Functional time data is not directly identifying."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "RT1_OreFunz",
+                    "anonymization_need": "No",
+                    "reasoning": "Functional time data is not directly identifying."
+                },
+                {
+                    "table": "BEMS_storico",
+                    "column": "UTA3_OreFunz",
+                    "anonymization_need": "No",
+                    "reasoning": "Functional time data is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Tarifa",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing tariff information is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Ano",
+                    "anonymization_need": "No",
+                    "reasoning": "Year data alone is not identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Versão",
+                    "anonymization_need": "No",
+                    "reasoning": "Version information is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Nível Tensão",
+                    "anonymization_need": "No",
+                    "reasoning": "Voltage level is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Tipo Tarifa",
+                    "anonymization_need": "No",
+                    "reasoning": "Tariff type is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Potência",
+                    "anonymization_need": "No",
+                    "reasoning": "Power data is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Escalão",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing tier information is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Potência.1",
+                    "anonymization_need": "No",
+                    "reasoning": "Power data is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Simples",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Ponta",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Cheia",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Vazio",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Super Vazio",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "Billing_data_period_distribution",
+                    "column": "Fora Vazio",
+                    "anonymization_need": "No",
+                    "reasoning": "Billing component is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Year",
+                    "anonymization_need": "No",
+                    "reasoning": "Year data alone is not identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Month",
+                    "anonymization_need": "No",
+                    "reasoning": "Month data alone is not identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Building_Id",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Building identifier could potentially be linked to individuals or locations, requiring anonymization."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Building_Type",
+                    "anonymization_need": "No",
+                    "reasoning": "Building type is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Building_Type_English",
+                    "anonymization_need": "No",
+                    "reasoning": "Building type in English is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Building",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Building name could potentially be linked to individuals or locations, requiring anonymization."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Address",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Address is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "District",
+                    "anonymization_need": "Yes",
+                    "reasoning": "District is a location identifier and could be a quasi-identifier."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Neighborhood",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Neighborhood is a location identifier and could be a quasi-identifier."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Longitude",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Geolocation data is a quasi-identifier and must be anonymized."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Latitude",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Geolocation data is a quasi-identifier and must be anonymized."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Sensor",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Sensor identifier could potentially be linked to individuals or locations, requiring anonymization."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Type",
+                    "anonymization_need": "No",
+                    "reasoning": "Type information is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Type_English",
+                    "anonymization_need": "No",
+                    "reasoning": "Type in English is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Class",
+                    "anonymization_need": "No",
+                    "reasoning": "Class information is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Class_English",
+                    "anonymization_need": "No",
+                    "reasoning": "Class in English is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Group",
+                    "anonymization_need": "No",
+                    "reasoning": "Group information is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Unit",
+                    "anonymization_need": "No",
+                    "reasoning": "Unit information is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Consumption",
+                    "anonymization_need": "No",
+                    "reasoning": "Consumption data is not directly identifying."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Comments_English",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Comments may contain identifying information and should be anonymized."
+                },
+                {
+                    "table": "ayuntamiento_de_madrid",
+                    "column": "Comments",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Comments may contain identifying information and should be anonymized."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "DATE",
+                    "anonymization_need": "No",
+                    "reasoning": "Date alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "TIMESTAMP",
+                    "anonymization_need": "No",
+                    "reasoning": "Timestamp alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "LOCATION",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Location data is a quasi-identifier and must be anonymized."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "ENERGY_SOURCE",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy source information is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "MEASURE",
+                    "anonymization_need": "No",
+                    "reasoning": "Measurement type is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "UNIT_OF_MEASURE",
+                    "anonymization_need": "No",
+                    "reasoning": "Unit of measure is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "INTERVAL",
+                    "anonymization_need": "No",
+                    "reasoning": "Interval data is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_electricity",
+                    "column": "VALUE",
+                    "anonymization_need": "No",
+                    "reasoning": "Value data is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "DATE",
+                    "anonymization_need": "No",
+                    "reasoning": "Date alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "TIMESTAMP",
+                    "anonymization_need": "No",
+                    "reasoning": "Timestamp alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "LOCATION",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Location data is a quasi-identifier and must be anonymized."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "ENERGY_SOURCE",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy source information is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "MEASURE",
+                    "anonymization_need": "No",
+                    "reasoning": "Measurement type is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "UNIT_OF_MEASURE",
+                    "anonymization_need": "No",
+                    "reasoning": "Unit of measure is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "INTERVAL",
+                    "anonymization_need": "No",
+                    "reasoning": "Interval data is not directly identifying."
+                },
+                {
+                    "table": "btc_tower_heating",
+                    "column": "VALUE",
+                    "anonymization_need": "No",
+                    "reasoning": "Value data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "NIPC/NIF",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Tax identification number is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Client Name",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Client name is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Account ID",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Account identifier is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "CPE/CUI",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Client/Installation identifier is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Voltage / Pressure Level",
+                    "anonymization_need": "No",
+                    "reasoning": "Technical data about voltage/pressure is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Site",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Site information could potentially be linked to individuals or locations, requiring anonymization."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Product Type",
+                    "anonymization_need": "No",
+                    "reasoning": "Product type information is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Issuance date",
+                    "anonymization_need": "No",
+                    "reasoning": "Date alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Billing Period Start Date",
+                    "anonymization_need": "No",
+                    "reasoning": "Date alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Billing Period End Date",
+                    "anonymization_need": "No",
+                    "reasoning": "Date alone is not identifying unless combined with other quasi-identifiers."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Document Official Number",
+                    "anonymization_need": "Yes",
+                    "reasoning": "Official document number is a direct identifier and must be anonymized."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Invoice Typology",
+                    "anonymization_need": "No",
+                    "reasoning": "Invoice typology is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Document Type",
+                    "anonymization_need": "No",
+                    "reasoning": "Document type is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Electronic Invoice",
+                    "anonymization_need": "No",
+                    "reasoning": "Electronic invoice flag is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Direct debit",
+                    "anonymization_need": "No",
+                    "reasoning": "Direct debit flag is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Bill Total per CPE - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "VAT Normal - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "VAT Intermediate - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "VAT Reduced - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "Total Excluding VAT - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Simple Energy - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Simple Energy - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Full Hours - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Full Hours - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Peak Hours - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Peak Hours - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Super Empty - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Super Empty - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Normal Empty - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Normal Empty - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Outside Empty - (€)",
+                    "anonymization_need": "No",
+                    "reasoning": "Financial data is not directly identifying."
+                },
+                {
+                    "table": "cascais_municipality",
+                    "column": "FM - Outside Empty - (kWh)",
+                    "anonymization_need": "No",
+                    "reasoning": "Energy consumption data is not directly identifying."
+                }
+            ]
+        }
+    }
+]
