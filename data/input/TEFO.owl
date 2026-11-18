@@ -99425,7 +99425,6 @@ An Observation is a Situation in which a Sensing method has been used to estimat
     <!-- http://www.iec.ch/TC57/CIM#Profile -->
 
     <owl:Class rdf:about="http://www.iec.ch/TC57/CIM#Profile">
-        <owl:equivalentClass rdf:resource="https://w3id.org/saref#Profile"/>
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#IdentifiedObject"/>
         <rdfs:comment>A profile is a simpler curve type.</rdfs:comment>
         <rdfs:comment>Describes the existence of a profile.  The MRID is usually defined as a static value by the document or artifact that defines the contents of the profile and the rules for using the profile.</rdfs:comment>
@@ -99438,7 +99437,6 @@ An Observation is a Situation in which a Sensing method has been used to estimat
 
     <owl:Class rdf:about="http://www.iec.ch/TC57/CIM#ProfileData">
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#Toplevel"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/saref#Profile"/>
         <rdfs:comment>Data for profile.</rdfs:comment>
         <rdfs:label xml:lang="en">ProfileData</rdfs:label>
     </owl:Class>
@@ -109210,12 +109208,6 @@ A unitary control element provides a housing for an aggregation of control or el
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasProfile"/>
-                <owl:allValuesFrom rdf:resource="https://w3id.org/saref#Profile"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasState"/>
                 <owl:allValuesFrom rdf:resource="https://w3id.org/saref#State"/>
             </owl:Restriction>
@@ -110103,46 +110095,6 @@ A unitary control element provides a housing for an aggregation of control or el
     
 
 
-    <!-- https://w3id.org/saref#Profile -->
-
-    <owl:Class rdf:about="https://w3id.org/saref#Profile">
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#consistsOf"/>
-                <owl:allValuesFrom rdf:resource="https://w3id.org/saref#Profile"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasPrice"/>
-                <owl:allValuesFrom rdf:resource="https://w3id.org/saref#Price"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasTime"/>
-                <owl:allValuesFrom rdf:resource="https://w3id.org/saref#Time"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#isAbout"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://w3id.org/saref#Commodity"/>
-                            <rdf:Description rdf:about="https://w3id.org/saref#Property"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">A specification associated to a device to collect information about a certain Property (e.g., Energy) or Commodity (e.g.Water) for optimizing its usage in the home, office or building in which the device is located. This specification is about a certain Property or Commodity (saref:isAbout), can be calculated over a time span (saref:hasTime ) and can be associated to some costs (saref:hasPrice). An example is the Power Profile defined in the SAREF4ENER extension that can be associated to a device for optimizing the Energy efficiency in the home, office or building in which the device is located.</rdfs:comment>
-        <rdfs:label xml:lang="en">Profile</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/saref#Property -->
 
     <owl:Class rdf:about="https://w3id.org/saref#Property">
@@ -110700,12 +110652,6 @@ A unitary control element provides a housing for an aggregation of control or el
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasFunction"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/saref#StartStopFunction"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasProfile"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#Profile"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
