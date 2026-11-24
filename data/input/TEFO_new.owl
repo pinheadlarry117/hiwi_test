@@ -6925,7 +6925,6 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
 
     <owl:ObjectProperty rdf:about="http://www.iec.ch/TC57/CIM#Command.DiscreteValue">
         <owl:inverseOf rdf:resource="http://www.iec.ch/TC57/CIM#DiscreteValue.Command"/>
-        <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:range rdf:resource="http://www.iec.ch/TC57/CIM#DiscreteValue"/>
         <rdfs:comment>The MeasurementValue that is controlled.</rdfs:comment>
         <rdfs:label>ClientEnd</rdfs:label>
@@ -10822,7 +10821,6 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
 
     <owl:ObjectProperty rdf:about="http://www.iec.ch/TC57/CIM#DiscreteValue.Command">
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#DiscreteValue"/>
-        <rdfs:range rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:comment>The Control variable associated with the MeasurementValue.</rdfs:comment>
         <rdfs:label xml:lang="en">Command</rdfs:label>
         <rdfs:label>SupplierEnd</rdfs:label>
@@ -46382,7 +46380,6 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
     <owl:ObjectProperty rdf:about="http://www.iec.ch/TC57/CIM#ValueAliasSet.Commands">
         <owl:inverseOf rdf:resource="http://www.iec.ch/TC57/CIM#ValueAliasSet_merged"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#ValueAliasSet"/>
-        <rdfs:range rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:comment>The Commands using the set for translation.</rdfs:comment>
         <rdfs:label>ClientEnd</rdfs:label>
         <rdfs:label xml:lang="en">Commands</rdfs:label>
@@ -46432,7 +46429,6 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
     <!-- http://www.iec.ch/TC57/CIM#ValueAliasSet_merged -->
 
     <owl:ObjectProperty rdf:about="http://www.iec.ch/TC57/CIM#ValueAliasSet_merged">
-        <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Discrete"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#RaiseLowerCommand"/>
         <rdfs:range rdf:resource="http://www.iec.ch/TC57/CIM#ValueAliasSet"/>
@@ -57278,9 +57274,7 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
 
     <owl:ObjectProperty rdf:about="http://www.w3.org/ns/sosa/madeBySensor">
         <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <schema:domainIncludes rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
-        <schema:rangeIncludes rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <rdfs:comment xml:lang="en">Relation between an Observation and the Sensor which made the Observation.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/sosa/"/>
         <rdfs:label xml:lang="en">made by sensor</rdfs:label>
@@ -57307,9 +57301,7 @@ The energy supply is provided by energy production or energy storage.</rdfs:comm
     <!-- http://www.w3.org/ns/sosa/observes -->
 
     <owl:ObjectProperty rdf:about="http://www.w3.org/ns/sosa/observes">
-        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
-        <schema:domainIncludes rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
         <schema:rangeIncludes rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
         <rdfs:comment xml:lang="en">Relation between a Sensor and an ObservableProperty that it is capable of sensing.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/sosa/"/>
@@ -79887,7 +79879,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
     <!-- http://www.iec.ch/TC57/CIM#normalValue_merged -->
 
     <owl:DatatypeProperty rdf:about="http://www.iec.ch/TC57/CIM#normalValue_merged">
-        <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Discrete"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:comment>Normal measurement value e.g. used for percentage calculations.</rdfs:comment>
@@ -80999,7 +80990,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#AccumulatorLimit"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#AccumulatorValue"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Classification"/>
-        <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#Command"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#DiscreteValue"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#IntegerQuantity"/>
         <rdfs:domain rdf:resource="http://www.iec.ch/TC57/CIM#ValueToAlias"/>
@@ -85544,12 +85534,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
     <owl:Class rdf:about="http://webprotege.stanford.edu/R7ZX8WQXUGxp9vhiILPtj97">
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasState"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#OnOffFunction"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasDescription"/>
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
             </owl:Restriction>
@@ -85688,14 +85672,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
     <owl:Class rdf:about="http://webprotege.stanford.edu/R9Lha7bBAbXWpAXs3LEXiBM">
         <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9zZnEzh8zvn7is0mE0LthT"/>
         <rdfs:label>Damper</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://webprotege.stanford.edu/R9Ss0nlABbeWn3nuA9NaaUI -->
-
-    <owl:Class rdf:about="http://webprotege.stanford.edu/R9Ss0nlABbeWn3nuA9NaaUI">
-        <rdfs:label>Control Device</rdfs:label>
     </owl:Class>
     
 
@@ -85980,7 +85956,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
     <!-- http://webprotege.stanford.edu/RDE6cVxTumawuTFWQH5VCIt -->
 
     <owl:Class rdf:about="http://webprotege.stanford.edu/RDE6cVxTumawuTFWQH5VCIt">
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9Ss0nlABbeWn3nuA9NaaUI"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://webprotege.stanford.edu/R4T4qE1pipLEVhQIalc1yF"/>
@@ -88211,7 +88186,7 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
                 <owl:allValuesFrom rdf:resource="https://w3id.org/saref#Device"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <owl:disjointWith rdf:resource="https://saref.etsi.org/core/UnitOfMeasure"/>
+        <owl:disjointWith rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Unit_of_measure"/>
         <rdfs:comment>CIm data type</rdfs:comment>
     </owl:Class>
     
@@ -88931,17 +88906,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#PrimeMover"/>
         <rdfs:comment>A prime mover that is typically fuelled by gas or light oil.</rdfs:comment>
         <rdfs:label xml:lang="en">CombustionTurbine</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://www.iec.ch/TC57/CIM#Command -->
-
-    <owl:Class rdf:about="http://www.iec.ch/TC57/CIM#Command">
-        <owl:equivalentClass rdf:resource="https://w3id.org/saref#Command"/>
-        <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#Control"/>
-        <rdfs:comment>A Command is a discrete control used for supervisory control.</rdfs:comment>
-        <rdfs:label xml:lang="en">Command</rdfs:label>
     </owl:Class>
     
 
@@ -97603,8 +97567,22 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
     <!-- http://www.iec.ch/TC57/CIM#OnOff -->
 
     <owl:Class rdf:about="http://www.iec.ch/TC57/CIM#OnOff">
-        <owl:equivalentClass rdf:resource="https://w3id.org/saref#OnOffFunction"/>
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#Enumeration"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/saref#ActuatingFunction"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/saref#hasCommand"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://w3id.org/saref#OffCommand"/>
+                            <rdf:Description rdf:about="https://w3id.org/saref#OnCommand"/>
+                            <rdf:Description rdf:about="https://w3id.org/saref#ToggleCommand"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment>ONOFF</rdfs:comment>
         <rdfs:label xml:lang="en">OnOff</rdfs:label>
     </owl:Class>
@@ -105248,12 +105226,6 @@ sameThing(P1, P2) :- type(P1, Point), type(P2, Point), spaciallyIntersects(P1, P
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/madeBySensor"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.oclc.org/NET/ssnx/ssn#featureOfInterest"/>
                 <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
                 <owl:onClass rdf:resource="http://purl.oclc.org/NET/ssnx/ssn#FeatureOfInterest"/>
@@ -105275,13 +105247,6 @@ sameThing(P1, P2) :- type(P1, Point), type(P2, Point), spaciallyIntersects(P1, P
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/madeBySensor"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/sbeo#atTime"/>
                 <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedLong"/>
             </owl:Restriction>
@@ -105297,20 +105262,6 @@ sameThing(P1, P2) :- type(P1, Point), type(P2, Point), spaciallyIntersects(P1, P
         <rdfs:label xml:lang="en">Observation</rdfs:label>
         <skos:definition xml:lang="en">Act of carrying out an (Observation) Procedure to estimate or calculate a value of a property of a FeatureOfInterest. Links to a Sensor to describe what made the Observation and how; links to an ObservableProperty to describe what the result is an estimate of, and to a FeatureOfInterest to detail what that property was associated with.</skos:definition>
         <skos:example xml:lang="en">The activity of estimating the intensity of an Earthquake using the Mercalli intensity scale is an Observation as is measuring the moment magnitude, i.e., the energy released by said earthquake.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- http://www.w3.org/ns/sosa/Sensor -->
-
-    <owl:Class rdf:about="http://www.w3.org/ns/sosa/Sensor">
-        <owl:equivalentClass rdf:resource="https://saref.etsi.org/saref4bldg/Sensor"/>
-        <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/Sensor"/>
-        <rdfs:comment xml:lang="en">Device, agent (including humans), or software (simulation) involved in, or implementing, a Procedure. Sensors respond to a stimulus, e.g., a change in the environment, or input data composed from the results of prior Observations, and generate a Result. Sensors can be hosted by Platforms.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/sosa/"/>
-        <rdfs:label xml:lang="en">Sensor</rdfs:label>
-        <skos:definition xml:lang="en">Device, agent (including humans), or software (simulation) involved in, or implementing, a Procedure. Sensors respond to a stimulus, e.g., a change in the environment, or input data composed from the results of prior Observations, and generate a Result. Sensors can be hosted by Platforms.</skos:definition>
-        <skos:example xml:lang="en">Accelerometers, gyroscopes, barometers, magnetometers, and so forth are Sensors that are typically mounted on a modern smart phone (which acts as Platform). Other examples of sensors include the human eyes.</skos:example>
     </owl:Class>
     
 
@@ -105363,7 +105314,6 @@ sameThing(P1, P2) :- type(P1, Point), type(P2, Point), spaciallyIntersects(P1, P
     <!-- http://www.wurvoc.org/vocabularies/om-1.8/Unit_of_measure -->
 
     <owl:Class rdf:about="http://www.wurvoc.org/vocabularies/om-1.8/Unit_of_measure">
-        <owl:equivalentClass rdf:resource="https://saref.etsi.org/core/UnitOfMeasure"/>
         <rdfs:comment xml:lang="en">The unit of the observation value or KPI calculation value</rdfs:comment>
         <rdfs:label>Unit_of_measure</rdfs:label>
     </owl:Class>
@@ -105407,31 +105357,9 @@ sameThing(P1, P2) :- type(P1, Point), type(P2, Point), spaciallyIntersects(P1, P
     
 
 
-    <!-- https://saref.etsi.org/core/Sensor -->
-
-    <owl:Class rdf:about="https://saref.etsi.org/core/Sensor">
-        <rdfs:comment xml:lang="en">A device that detects and responds to events or changes in the physical environment such as light, motion, or temperature changes.
-A device that has category saref:Sensor and performs a saref:SensingFunction.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://saref.etsi.org/core/"/>
-        <rdfs:label xml:lang="en">Sensor</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://saref.etsi.org/core/UnitOfMeasure -->
-
-    <owl:Class rdf:about="https://saref.etsi.org/core/UnitOfMeasure">
-        <rdfs:comment xml:lang="en">The unit of measure is a standard for measurement of a quantity, such as a Property. For example,  Power is a property and Watt is a unit of power that represents a definite predetermined power: when we say 10 Watt, we actually mean 10 times the definite predetermined power called &quot;watt&quot;. Our definition is based on the definition of unit of measure in the Ontology of units of Measure (OM). We propose here a list of some units of measure that are relevant for the purpose of the Smart Appliances ontology, but this list can be extended.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://saref.etsi.org/core/"/>
-        <rdfs:label xml:lang="en">Unit of measure</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- https://saref.etsi.org/saref4bldg/AirToAirHeatRecovery -->
 
     <owl:Class rdf:about="https://saref.etsi.org/saref4bldg/AirToAirHeatRecovery">
-        <owl:equivalentClass rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Air_to_air_heat_recovery"/>
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/EnergyConversionDevice"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -105493,8 +105421,8 @@ Audio-visual appliances may be fixed in place or may be able to be moved from on
     <!-- https://saref.etsi.org/saref4bldg/Boiler -->
 
     <owl:Class rdf:about="https://saref.etsi.org/saref4bldg/Boiler">
-        <owl:equivalentClass rdf:resource="https://w3id.org/respond#Boiler"/>
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/EnergyConversionDevice"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/respond#HeatingDevice"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://saref.etsi.org/saref4bldg/energySource"/>
@@ -106400,20 +106328,6 @@ A protective device provides protection against electrical current only (not as 
     
 
 
-    <!-- https://saref.etsi.org/saref4bldg/Sensor -->
-
-    <owl:Class rdf:about="https://saref.etsi.org/saref4bldg/Sensor">
-        <rdfs:subClassOf rdf:resource="https://saref.etsi.org/core/Sensor"/>
-        <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/DistributionControlDevice"/>
-        <rdfs:comment xml:lang="en">A sensor is a device that measures a physical quantity and converts it into a signal which can be read by an observer or by an instrument.</rdfs:comment>
-        <rdfs:label xml:lang="en">Sensor</rdfs:label>
-        <rdfs:seeAlso>https://w3id.org/ifc/IFC4_ADD1#IfcSensor</rdfs:seeAlso>
-        <prov:hadPrimarySource rdf:resource="http://www.buildingsmart-tech.org/ifc/IFC4/Add1/html/schema/ifcbuildingcontrolsdomain/lexical/ifcsensor.htm"/>
-        <prov:hadPrimarySource rdf:resource="http://www.buildingsmart-tech.org/ifc/IFC4/Add1/html/schema/ifcbuildingcontrolsdomain/pset/pset_sensortypecommon.htm"/>
-    </owl:Class>
-    
-
-
     <!-- https://saref.etsi.org/saref4bldg/ShadingDevice -->
 
     <owl:Class rdf:about="https://saref.etsi.org/saref4bldg/ShadingDevice">
@@ -106781,12 +106695,6 @@ A unitary control element provides a housing for an aggregation of control or el
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasState"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#OnOffFunction"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasDescription"/>
                 <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
             </owl:Restriction>
@@ -106861,14 +106769,6 @@ A unitary control element provides a housing for an aggregation of control or el
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label>Air flow sensor</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://sargon-n5geh.netlify.app/ontology/1.0/classes/Air_to_air_heat_recovery -->
-
-    <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Air_to_air_heat_recovery">
-        <rdfs:label>Air to air heat recovery</rdfs:label>
     </owl:Class>
     
 
@@ -107920,18 +107820,6 @@ A unitary control element provides a housing for an aggregation of control or el
     
 
 
-    <!-- https://w3id.org/respond#Boiler -->
-
-    <owl:Class rdf:about="https://w3id.org/respond#Boiler">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/respond#HeatingDevice"/>
-        <rdfs:comment xml:lang="en">A device that heats water, especially to provide heating and hot water in a house.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://w3id.org/respond"/>
-        <rdfs:label xml:lang="en">Boiler</rdfs:label>
-        <ns1:term_status>stable</ns1:term_status>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/respond#CommonArea -->
 
     <owl:Class rdf:about="https://w3id.org/respond#CommonArea">
@@ -108352,7 +108240,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://w3id.org/saref#Actuator -->
 
     <owl:Class rdf:about="https://w3id.org/saref#Actuator">
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9Ss0nlABbeWn3nuA9NaaUI"/>
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/DistributionControlDevice"/>
         <rdfs:subClassOf rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/ControlDevice"/>
         <rdfs:subClassOf>
@@ -108560,6 +108447,7 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://w3id.org/saref#Command -->
 
     <owl:Class rdf:about="https://w3id.org/saref#Command">
+        <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#Control"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasCommand"/>
@@ -109081,12 +108969,6 @@ A unitary control element provides a housing for an aggregation of control or el
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#Switch"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasFunction"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#OnOffFunction"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasState"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/saref#OnOffState"/>
             </owl:Restriction>
@@ -109144,19 +109026,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://w3id.org/saref#Measurement -->
 
     <owl:Class rdf:about="https://w3id.org/saref#Measurement">
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#isMeasuredIn"/>
-                <owl:allValuesFrom rdf:resource="https://saref.etsi.org/core/UnitOfMeasure"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#isMeasuredIn"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="https://saref.etsi.org/core/UnitOfMeasure"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasTimestamp"/>
@@ -109388,30 +109257,6 @@ A unitary control element provides a housing for an aggregation of control or el
     
 
 
-    <!-- https://w3id.org/saref#OnOffFunction -->
-
-    <owl:Class rdf:about="https://w3id.org/saref#OnOffFunction">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/saref#ActuatingFunction"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#hasCommand"/>
-                <owl:allValuesFrom>
-                    <owl:Class>
-                        <owl:unionOf rdf:parseType="Collection">
-                            <rdf:Description rdf:about="https://w3id.org/saref#OffCommand"/>
-                            <rdf:Description rdf:about="https://w3id.org/saref#OnCommand"/>
-                            <rdf:Description rdf:about="https://w3id.org/saref#ToggleCommand"/>
-                        </owl:unionOf>
-                    </owl:Class>
-                </owl:allValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment>An actuating function that allows to switch on and off an actuator</rdfs:comment>
-        <rdfs:label>On off function</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/saref#OnOffState -->
 
     <owl:Class rdf:about="https://w3id.org/saref#OnOffState">
@@ -109608,8 +109453,8 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://w3id.org/saref#Sensor -->
 
     <owl:Class rdf:about="https://w3id.org/saref#Sensor">
-        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9Ss0nlABbeWn3nuA9NaaUI"/>
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#AuxiliaryEquipment"/>
+        <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/DistributionControlDevice"/>
         <rdfs:subClassOf rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/ControlDevice"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -109950,12 +109795,6 @@ A unitary control element provides a housing for an aggregation of control or el
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#isOfferedBy"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/saref#LightSwitch"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#represents"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#OnOffFunction"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment>A type of service that represents an on/off function to the network</rdfs:comment>
