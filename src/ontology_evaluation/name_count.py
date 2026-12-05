@@ -3,7 +3,7 @@ from collections import defaultdict
 
 
 def main():
-    onto = get_ontology(r"C:\Users\75909\Desktop\hiwi\hiwi_test\data\input\TEFO_new.owl").load()
+    onto = get_ontology(r"C:\Users\75909\Desktop\hiwi\hiwi_test\data\input\TEFO_0212.owl").load()
 
     class_map = defaultdict(list)
 

@@ -58,7 +58,7 @@ def compare_names(excel_file, ontology_file):
 def main():
     excel_file = r"C:\Users\75909\Downloads\Data\Data\TEF TSO\Fault Detection and Clasification Data.xlsx"
 
-    ontology_file = r"C:\Users\75909\Desktop\hiwi\hiwi_test\data\input\TEFO_new.owl"
+    ontology_file = r"C:\Users\75909\Desktop\hiwi\hiwi_test\data\input\TEFO_0212.owl"
 
     compare_names(excel_file, ontology_file)
 
