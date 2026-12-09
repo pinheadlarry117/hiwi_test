@@ -5,9 +5,25 @@ from owlready2 import get_ontology
 def compare_names(excel_file, ontology_file):
     # Read Excel
     df = pd.read_excel(excel_file)
+    #df = pd.read_excel(
+    #    excel_file,
+    #    sheet_name="Fuel Cell Toyota Mirai Data Dic"
+    #)
+
+    xls = pd.ExcelFile(excel_file)
+    print(xls.sheet_names)
+
+    xls = pd.ExcelFile(excel_file)
+
+    #for sheet in xls.sheet_names:
+    #    df = pd.read_excel(excel_file, sheet_name=sheet)
+
+    #    print(f"\nSheet: {sheet}")
+    #    print(df.columns.tolist())
+    #    print(df.columns.tolist())
 
     excel_names = (
-        df["Variable name"]
+        df["Variable Name"]
         .dropna()
         .astype(str)
         .str.strip()
@@ -19,22 +35,12 @@ def compare_names(excel_file, ontology_file):
     # Load ontology
     onto = get_ontology(ontology_file).load()
 
-    # Collect classes + properties
+    # Collect classes 
     ontology_terms = set()
 
     ontology_terms.update(
         cls.name.strip().lower()
         for cls in onto.classes()
-    )
-
-    ontology_terms.update(
-        prop.name.strip().lower()
-        for prop in onto.object_properties()
-    )
-
-    ontology_terms.update(
-        prop.name.strip().lower()
-        for prop in onto.data_properties()
     )
 
     # Compare
@@ -56,7 +62,7 @@ def compare_names(excel_file, ontology_file):
 
 
 def main():
-    excel_file = r"C:\Users\75909\Downloads\Data\Data\TEF TSO\Fault Detection and Clasification Data.xlsx"
+    excel_file = r"C:\Users\75909\Downloads\Data\Data\TEF IND\DMP_TEF_IND.XLSX"
 
     ontology_file = r"C:\Users\75909\Desktop\hiwi\hiwi_test\data\input\TEFO_0212.owl"
 
