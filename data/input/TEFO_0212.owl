@@ -105865,12 +105865,6 @@ A unitary control element provides a housing for an aggregation of control or el
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#measuresProperty"/>
-                <owl:someValuesFrom rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Flow"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#accomplishes"/>
                 <owl:hasValue rdf:resource="https://w3id.org/saref#Comfort"/>
             </owl:Restriction>
@@ -106127,16 +106121,6 @@ A unitary control element provides a housing for an aggregation of control or el
 
     <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Filter">
         <rdfs:label>Filter</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://sargon-n5geh.netlify.app/ontology/1.0/classes/Flow -->
-
-    <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Flow">
-        <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#CIMDatatype"/>
-        <rdfs:comment>A property related to measurements of rates of flow, measured in m³/s. This may for instance be used to measure air flow in ventilation or water flow in district heating systems.</rdfs:comment>
-        <rdfs:label>Flow</rdfs:label>
     </owl:Class>
     
 
@@ -106512,14 +106496,6 @@ A unitary control element provides a housing for an aggregation of control or el
     
 
 
-    <!-- https://sargon-n5geh.netlify.app/ontology/1.0/classes/Timestamp -->
-
-    <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Timestamp">
-        <rdfs:label>Timestamp</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- https://sargon-n5geh.netlify.app/ontology/1.0/classes/Tube_bundle -->
 
     <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Tube_bundle">
@@ -106551,12 +106527,6 @@ A unitary control element provides a housing for an aggregation of control or el
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#hasFunction"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/saref#SensingFunction"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/saref#measuresProperty"/>
-                <owl:someValuesFrom rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Flow"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>

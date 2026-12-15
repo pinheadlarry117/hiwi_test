@@ -1,0 +1,1475 @@
+[
+    {
+        "model": "gpt-oss-120b",
+        "response": {
+            "columns": [
+                {
+                    "column": "Geopotential height  at 500 mb",
+                    "matches": []
+                },
+                {
+                    "column": "Geopotential height at 850 mb",
+                    "matches": []
+                },
+                {
+                    "column": "Geopotential height (model level 1)",
+                    "matches": []
+                },
+                {
+                    "column": "Geopotential height (model level 2)",
+                    "matches": []
+                },
+                {
+                    "column": "Geopotential height (model level 3)",
+                    "matches": []
+                },
+                {
+                    "column": "Temperature at 500 mb",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        },
+                        {
+                            "class_name": "TemperatureSensor",
+                            "uri": "http://www.w3id.org/saref#TemperatureSensor"
+                        }
+                    ]
+                },
+                {
+                    "column": "Temperature at 850 mb",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        },
+                        {
+                            "class_name": "TemperatureSensor",
+                            "uri": "http://www.w3id.org/saref#TemperatureSensor"
+                        }
+                    ]
+                },
+                {
+                    "column": "CAPE",
+                    "matches": []
+                },
+                {
+                    "column": "CIN",
+                    "matches": []
+                },
+                {
+                    "column": "Cloud cover (high)",
+                    "matches": []
+                },
+                {
+                    "column": "Cloud cover (low+mid)",
+                    "matches": []
+                },
+                {
+                    "column": "Cloud cover (mid)",
+                    "matches": []
+                },
+                {
+                    "column": "Accumulated precipitation",
+                    "matches": []
+                },
+                {
+                    "column": "Convective precipitation",
+                    "matches": []
+                },
+                {
+                    "column": "Accumulated snowfall (large-scale)",
+                    "matches": []
+                },
+                {
+                    "column": "Water equivalent of accumulated snow depth",
+                    "matches": []
+                },
+                {
+                    "column": "Snow level",
+                    "matches": []
+                },
+                {
+                    "column": "Downwelling shortwave flux (surface)",
+                    "matches": [
+                        {
+                            "class_name": "SolarIrradiance",
+                            "uri": "https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/WeatherOntology.owl#SolarIrradiance"
+                        }
+                    ]
+                },
+                {
+                    "column": "Downwelling longwave flux (surface)",
+                    "matches": []
+                },
+                {
+                    "column": "Latent heat flux (downward)",
+                    "matches": []
+                },
+                {
+                    "column": "Sensible heat flux (downward)",
+                    "matches": []
+                },
+                {
+                    "column": "Air temperature at 2 m",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        },
+                        {
+                            "class_name": "TemperatureSensor",
+                            "uri": "http://www.w3id.org/saref#TemperatureSensor"
+                        }
+                    ]
+                },
+                {
+                    "column": "Relative humidity at 2 m",
+                    "matches": [
+                        {
+                            "class_name": "Humidity",
+                            "uri": "https://w3id.org/saref#Humidity"
+                        }
+                    ]
+                },
+                {
+                    "column": "Zonal wind at 10 m",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Meridional wind at 10 m",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Wind speed at 10 m",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Wind direction at 10 m",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Wind gust",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Sea surface temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Visibility",
+                    "matches": []
+                },
+                {
+                    "column": "PBL height",
+                    "matches": []
+                },
+                {
+                    "column": "Topography",
+                    "matches": []
+                },
+                {
+                    "column": "Land/water mask",
+                    "matches": []
+                },
+                {
+                    "column": "Land use / vegetation type",
+                    "matches": []
+                },
+                {
+                    "column": "Zonal wind (model level 1)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Zonal wind (model level 2)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Zonal wind (model level 3)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Meridional wind (model level 1)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Meridional wind (model level 2)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Meridional wind (model level 3)",
+                    "matches": [
+                        {
+                            "class_name": "Wind",
+                            "uri": "https://w3id.org/saref#Wind"
+                        }
+                    ]
+                },
+                {
+                    "column": "Mean sea level pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Meteograms",
+                    "matches": []
+                },
+                {
+                    "column": "Row ID",
+                    "matches": []
+                },
+                {
+                    "column": "Event ID",
+                    "matches": []
+                },
+                {
+                    "column": "Location",
+                    "matches": [
+                        {
+                            "class_name": "Location",
+                            "uri": "http://www.iec.ch/TC57/CIM#Location"
+                        }
+                    ]
+                },
+                {
+                    "column": "Trip Date and Time",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Trip End Time",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Fetched Time",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Insert Date and Time",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Type",
+                    "matches": []
+                },
+                {
+                    "column": "Type ID",
+                    "matches": []
+                },
+                {
+                    "column": "Trip Cause",
+                    "matches": []
+                },
+                {
+                    "column": "Location Distance",
+                    "matches": [
+                        {
+                            "class_name": "Distance",
+                            "uri": "https://w3id.org/sbeo#Distance"
+                        }
+                    ]
+                },
+                {
+                    "column": "System",
+                    "matches": []
+                },
+                {
+                    "column": "System ID",
+                    "matches": []
+                },
+                {
+                    "column": "Configuration File",
+                    "matches": []
+                },
+                {
+                    "column": "Data File",
+                    "matches": []
+                },
+                {
+                    "column": "Information File",
+                    "matches": []
+                },
+                {
+                    "column": "Classification",
+                    "matches": [
+                        {
+                            "class_name": "Classification",
+                            "uri": "http://www.iec.ch/TC57/CIM#Classification"
+                        }
+                    ]
+                },
+                {
+                    "column": "Deleted",
+                    "matches": []
+                },
+                {
+                    "column": "Succesful APV",
+                    "matches": []
+                },
+                {
+                    "column": "VF Response OK",
+                    "matches": []
+                },
+                {
+                    "column": "Protection Working OK",
+                    "matches": []
+                },
+                {
+                    "column": "Seen",
+                    "matches": []
+                },
+                {
+                    "column": "User Update Name",
+                    "matches": []
+                },
+                {
+                    "column": "Update Date and Time",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Leistung",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "building name",
+                    "matches": [
+                        {
+                            "class_name": "Building",
+                            "uri": "https://w3id.org/seas/Building"
+                        }
+                    ]
+                },
+                {
+                    "column": "supply number",
+                    "matches": []
+                },
+                {
+                    "column": "timestamp of consumption",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "building consumption",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "Time",
+                    "matches": [
+                        {
+                            "class_name": "Time",
+                            "uri": "https://w3id.org/saref#Time"
+                        }
+                    ]
+                },
+                {
+                    "column": "Dyno speed",
+                    "matches": []
+                },
+                {
+                    "column": "Tractive force",
+                    "matches": []
+                },
+                {
+                    "column": "Load cell force",
+                    "matches": []
+                },
+                {
+                    "column": "Disatnce",
+                    "matches": [
+                        {
+                            "class_name": "Distance",
+                            "uri": "https://w3id.org/sbeo#Distance"
+                        }
+                    ]
+                },
+                {
+                    "column": "Cell temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Cell humidity",
+                    "matches": [
+                        {
+                            "class_name": "Humidity",
+                            "uri": "https://w3id.org/saref#Humidity"
+                        }
+                    ]
+                },
+                {
+                    "column": "Cell pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Main H₂ supply pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Vehicle H₂ delivery pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Low flow (H₂)",
+                    "matches": [
+                        {
+                            "class_name": "Flow",
+                            "uri": "https://w3id.org/saref#Flow"
+                        }
+                    ]
+                },
+                {
+                    "column": "Front tire temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "High flow (H₂)",
+                    "matches": [
+                        {
+                            "class_name": "Flow",
+                            "uri": "https://w3id.org/saref#Flow"
+                        }
+                    ]
+                },
+                {
+                    "column": "Drive trace schedule",
+                    "matches": [
+                        {
+                            "class_name": "Schedule",
+                            "uri": "http://www.iec.ch/TC57/CIM#Schedule"
+                        }
+                    ]
+                },
+                {
+                    "column": "Exhaust bag",
+                    "matches": []
+                },
+                {
+                    "column": "Radiator outlet air temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Engine bay temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Cabin temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Upper vent temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Lower vent temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Solar array temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC output current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC output voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC output power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂-water pump current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂-water pump power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "12 V battery voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "12 V battery current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "DC–DC current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "DC–DC power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "Heater current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "Heater power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery charge (Ah)",
+                    "matches": [
+                        {
+                            "class_name": "Charge",
+                            "uri": "http://www.iec.ch/TC57/CIM#Charge"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery energy (Wh)",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC cumulative current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC cumulative energy",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂-water pump voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂-water pump charge (Ah)",
+                    "matches": [
+                        {
+                            "class_name": "Charge",
+                            "uri": "http://www.iec.ch/TC57/CIM#Charge"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂-water pump energy (Wh)",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "12 V battery charge (Ah)",
+                    "matches": [
+                        {
+                            "class_name": "Charge",
+                            "uri": "http://www.iec.ch/TC57/CIM#Charge"
+                        }
+                    ]
+                },
+                {
+                    "column": "12 V battery energy (Wh)",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "DC–DC output voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "DC–DC cumulative charge",
+                    "matches": [
+                        {
+                            "class_name": "Charge",
+                            "uri": "http://www.iec.ch/TC57/CIM#Charge"
+                        }
+                    ]
+                },
+                {
+                    "column": "DC–DC cumulative energy",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "Heater voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "Heater charge",
+                    "matches": [
+                        {
+                            "class_name": "Charge",
+                            "uri": "http://www.iec.ch/TC57/CIM#Charge"
+                        }
+                    ]
+                },
+                {
+                    "column": "Heater energy",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC reactor temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Cabin temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Regenerative brake torque",
+                    "matches": []
+                },
+                {
+                    "column": "FC reactor temperature estimate",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC target output power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC target current",
+                    "matches": [
+                        {
+                            "class_name": "Current",
+                            "uri": "https://w3id.org/saref#Current"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC converter estimated water temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC target voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC converter output voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC output power",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "Ambient temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC internal resistance",
+                    "matches": [
+                        {
+                            "class_name": "Resistance",
+                            "uri": "http://www.iec.ch/TC57/CIM#Resistance"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂ injector 1 request",
+                    "matches": []
+                },
+                {
+                    "column": "H₂ injector 2 request",
+                    "matches": []
+                },
+                {
+                    "column": "H₂ injector 3 request",
+                    "matches": []
+                },
+                {
+                    "column": "FC exhaust valve request",
+                    "matches": [
+                        {
+                            "class_name": "Valve",
+                            "uri": "https://w3id.org/saref#Valve"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC converter input voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC converter output voltage",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "Low-range H₂ pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Medium-range H₂ pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "High-range H₂ pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "FC air compressor torque",
+                    "matches": []
+                },
+                {
+                    "column": "Target low-range H₂ pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "H₂ pump motor temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Medium-range H₂ pressure (smoothed)",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Drive motor temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Drive motor speed",
+                    "matches": [
+                        {
+                            "class_name": "Speed",
+                            "uri": "https://w3id.org/saref#Speed"
+                        }
+                    ]
+                },
+                {
+                    "column": "Drive motor torque",
+                    "matches": []
+                },
+                {
+                    "column": "Radiator valve position",
+                    "matches": [
+                        {
+                            "class_name": "Valve",
+                            "uri": "https://w3id.org/saref#Valve"
+                        }
+                    ]
+                },
+                {
+                    "column": "Barometric pressure (smoothed)",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Low-voltage before boost",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "High-voltage after boost",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "Boost ratio",
+                    "matches": [
+                        {
+                            "class_name": "Ratio",
+                            "uri": "https://w3id.org/sbeo#Ratio"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery inlet air temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery temperature (tb1)",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery temperature (tb2)",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery temperature (tb3)",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery power limit (with control)",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery power limit (without control)",
+                    "matches": [
+                        {
+                            "class_name": "Power",
+                            "uri": "https://w3id.org/saref#Power"
+                        }
+                    ]
+                },
+                {
+                    "column": "HVAC evaporator fin temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HVAC pressure",
+                    "matches": [
+                        {
+                            "class_name": "Pressure",
+                            "uri": "https://w3id.org/saref#Pressure"
+                        }
+                    ]
+                },
+                {
+                    "column": "Driver set temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Passenger set temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Glass temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 1",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 2",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 3",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 4",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 5",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 6",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 7",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 8",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 9",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 10",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 11",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 12",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 13",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 14",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 15",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 16",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "HV battery block voltage 17",
+                    "matches": [
+                        {
+                            "class_name": "Voltage",
+                            "uri": "https://w3id.org/saref#Voltage"
+                        }
+                    ]
+                },
+                {
+                    "column": "Glass surroundings temperature",
+                    "matches": [
+                        {
+                            "class_name": "Temperature",
+                            "uri": "https://w3id.org/saref#Temperature"
+                        }
+                    ]
+                },
+                {
+                    "column": "Glass humidity",
+                    "matches": [
+                        {
+                            "class_name": "Humidity",
+                            "uri": "https://w3id.org/saref#Humidity"
+                        }
+                    ]
+                },
+                {
+                    "column": "Process_ID",
+                    "matches": [
+                        {
+                            "class_name": "Process",
+                            "uri": "http://www.iec.ch/TC57/CIM#Process"
+                        }
+                    ]
+                },
+                {
+                    "column": "Machine_ID",
+                    "matches": []
+                },
+                {
+                    "column": "Timestamp",
+                    "matches": [
+                        {
+                            "class_name": "DateTime",
+                            "uri": "http://www.iec.ch/TC57/CIM#DateTime"
+                        }
+                    ]
+                },
+                {
+                    "column": "Process_Parameter",
+                    "matches": [
+                        {
+                            "class_name": "Parameter",
+                            "uri": "http://www.iec.ch/TC57/CIM#Parameter"
+                        }
+                    ]
+                },
+                {
+                    "column": "Process_Variable",
+                    "matches": [
+                        {
+                            "class_name": "Variable",
+                            "uri": "http://identifiers.org/mamo/Variable"
+                        }
+                    ]
+                },
+                {
+                    "column": "Performance_Indicator",
+                    "matches": []
+                },
+                {
+                    "column": "Energy_Consumption",
+                    "matches": [
+                        {
+                            "class_name": "EnergyConsumption",
+                            "uri": "https://w3id.org/saref#EnergyConsumption"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]
