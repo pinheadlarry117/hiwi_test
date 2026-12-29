@@ -492,7 +492,6 @@
     <owl:ObjectProperty rdf:about="http://energy.linkeddata.es/em-kpi/ontology#hasAirConditionedVolume">
         <owl:inverseOf rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#isAirConditionedVolumeOf"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
         <rdfs:range rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Volume"/>
         <rdfs:comment xml:lang="en">Relation linking a Building and its air conditioned Volume.</rdfs:comment>
         <rdfs:label xml:lang="en">hasAirConditionedVolume</rdfs:label>
@@ -505,7 +504,6 @@
     <owl:ObjectProperty rdf:about="http://energy.linkeddata.es/em-kpi/ontology#hasArea">
         <owl:inverseOf rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#isAreaOf"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
         <rdfs:range rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Area"/>
         <rdfs:comment xml:lang="en">Relation linking Building and its constructed Area.</rdfs:comment>
         <rdfs:label xml:lang="en">hasArea</rdfs:label>
@@ -555,7 +553,6 @@
     <owl:ObjectProperty rdf:about="http://energy.linkeddata.es/em-kpi/ontology#hasBuildingType">
         <owl:inverseOf rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#isBuildingTypeOf"/>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
         <rdfs:range rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#BuildingType"/>
         <rdfs:comment xml:lang="en">Relation linking a Building and its functional type</rdfs:comment>
         <rdfs:label xml:lang="en">hasBuildingType</rdfs:label>
@@ -60413,7 +60410,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
 
     <owl:DatatypeProperty rdf:about="http://energy.linkeddata.es/em-kpi/ontology#hasYearOfConstruction">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
         <rdfs:comment xml:lang="en">Relation linking Building and its constructed year. </rdfs:comment>
         <rdfs:label xml:lang="en">hasYearOfConstruction</rdfs:label>
@@ -84057,12 +84053,6 @@ If a foaf:Person becomes responsible or a leader of a social unit, this property
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#contains"/>
-                <owl:someValuesFrom rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.org/dc/terms/title"/>
                 <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
                 <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
@@ -106465,13 +106455,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://sargon-n5geh.netlify.app/ontology/1.0/classes/Tenant -->
 
     <owl:Class rdf:about="https://sargon-n5geh.netlify.app/ontology/1.0/classes/Tenant">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/saref#BuildingRelated"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/live_in"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#BuildingRelated"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/has_email"/>
@@ -107029,12 +107012,6 @@ A unitary control element provides a housing for an aggregation of control or el
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/located_in"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#BuildingRelated"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
                 <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/sub_category"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/saref#Device"/>
             </owl:Restriction>
@@ -107106,66 +107083,6 @@ A unitary control element provides a housing for an aggregation of control or el
         <rdfs:subClassOf rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#EnergyConsumerFacility"/>
         <rdfs:comment>The household appliance that consumes energy, such as fridge, oven, TV, etc.</rdfs:comment>
         <rdfs:label>Appliance</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/saref#BuildingRelated -->
-
-    <owl:Class rdf:about="https://w3id.org/saref#BuildingRelated">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/sbeo#Space"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/seas/BuildingSpace"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/has_sensor"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#Sensor"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/data_provider"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/description"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/floors_above_ground"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/floors_below_ground"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/operation_sequence"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/owner"/>
-                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/data_properties/address"/>
-                <owl:hasValue>Geo:json</owl:hasValue>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment>A category that includes devices as described by building related data models, such as IFC and FIEMSER </rdfs:comment>
-        <rdfs:label>Building</rdfs:label>
     </owl:Class>
     
 
@@ -107266,12 +107183,6 @@ A unitary control element provides a housing for an aggregation of control or el
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#AssetContainer"/>
         <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bot#Element"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/located_at"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#BuildingRelated"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/saref#accomplishes"/>
@@ -108130,12 +108041,6 @@ A unitary control element provides a housing for an aggregation of control or el
         <rdfs:subClassOf rdf:resource="http://www.iec.ch/TC57/CIM#AuxiliaryEquipment"/>
         <rdfs:subClassOf rdf:resource="https://saref.etsi.org/saref4bldg/DistributionControlDevice"/>
         <rdfs:subClassOf rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/classes/ControlDevice"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/located_in"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#BuildingRelated"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/sub_category"/>
@@ -110758,8 +110663,56 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://w3id.org/seas/Building -->
 
     <owl:Class rdf:about="https://w3id.org/seas/Building">
+        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/sbeo#Space"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/seas/BuildingSpace"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#isAssociatedObjectOf"/>
+                <owl:someValuesFrom rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#KPICalculation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#contains"/>
+                <owl:someValuesFrom rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#BuildingThing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasAirConditionedVolume"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Volume"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasArea"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.iec.ch/TC57/CIM#Area"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasBuildingType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#BuildingType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasYearOfConstruction"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.org/dc/terms/title"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">Buildings are roofed constructions which can be used separately, have been built for permanent purposes, can be entered by persons and are suitable or intended for protecting persons, animals or objects.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="https://w3id.org/seas/BuildingOntology"/>
         <rdfs:label xml:lang="en">Building</rdfs:label>
@@ -111072,13 +111025,6 @@ A unitary control element provides a housing for an aggregation of control or el
 
     <owl:Class rdf:about="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#BuildingThing">
         <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#isIn"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">All things (here physical objects) that creates a building, it is intended as root of all building components.</rdfs:comment>
         <rdfs:label xml:lang="en">BuildingThing</rdfs:label>
     </owl:Class>
@@ -111338,7 +111284,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#Floor -->
 
     <owl:Class rdf:about="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#Floor">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:subClassOf rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#BuildingElement"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -111350,12 +111295,6 @@ A unitary control element provides a housing for an aggregation of control or el
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/has_zone"/>
                 <owl:someValuesFrom rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Zone"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://sargon-n5geh.netlify.app/ontology/1.0/object_properties/in_building"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/saref#BuildingRelated"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -111477,63 +111416,6 @@ A unitary control element provides a housing for an aggregation of control or el
         <rdfs:subClassOf rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#BuildingParameter"/>
         <rdfs:comment xml:lang="en">Specifies the area of the building.</rdfs:comment>
         <rdfs:label xml:lang="en">Area</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building -->
-
-    <owl:Class rdf:about="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building">
-        <rdfs:subClassOf rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#PhysicalObject"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#isAssociatedObjectOf"/>
-                <owl:someValuesFrom rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#KPICalculation"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#contains"/>
-                <owl:someValuesFrom rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/EnergyResourceOntology.owl#BuildingThing"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasAirConditionedVolume"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Volume"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasArea"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Area"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasBuildingType"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onClass rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#BuildingType"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://energy.linkeddata.es/em-kpi/ontology#hasYearOfConstruction"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.org/dc/terms/title"/>
-                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
-                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:comment xml:lang="en">The building in the district.</rdfs:comment>
-        <rdfs:label xml:lang="en">Building</rdfs:label>
     </owl:Class>
     
 
@@ -133949,7 +133831,6 @@ A unitary control element provides a housing for an aggregation of control or el
 
     <owl:NamedIndividual rdf:about="http://www.iec.ch/TC57/CIM#RevenueKind.industrial">
         <rdf:type rdf:resource="http://www.iec.ch/TC57/CIM#RevenueKind"/>
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>Industrial revenue.</rdfs:comment>
         <rdfs:label xml:lang="en">industrial</rdfs:label>
     </owl:NamedIndividual>
@@ -141267,7 +141148,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#household -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#household">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -141302,7 +141182,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#municipalFacilities -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#municipalFacilities">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -141311,7 +141190,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#oilmill -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#oilmill">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -141320,7 +141198,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#residentialBuilding -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#residentialBuilding">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -141329,7 +141206,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#school -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#school">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -141347,7 +141223,6 @@ A unitary control element provides a housing for an aggregation of control or el
     <!-- http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#wineries -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/stu/ontologies/2024/9/sargon2#wineries">
-        <rdf:type rdf:resource="https://w3id.org/saref#BuildingRelated"/>
         <rdfs:comment>A type of building.</rdfs:comment>
     </owl:NamedIndividual>
     
@@ -142165,16 +142040,6 @@ A unitary control element provides a housing for an aggregation of control or el
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://energy.linkeddata.es/em-kpi/ontology#BuildingEquipment"/>
-            <rdf:Description rdf:about="http://energy.linkeddata.es/em-kpi/ontology#District"/>
-            <rdf:Description rdf:about="http://energy.linkeddata.es/em-kpi/ontology#Occupant"/>
-            <rdf:Description rdf:about="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#Building"/>
-            <rdf:Description rdf:about="https://www.auto.tuwien.ac.at/downloads/thinkhome/ontology/gbBuildingOntology.owl#BuildingElement"/>
-        </owl:members>
-    </rdf:Description>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
